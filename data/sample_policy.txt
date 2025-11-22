@@ -1,0 +1,3 @@
+This document outlines the company’s GDPR data handling policy.
+All personal data must be anonymized before analysis.
+Employees must not share customer data without consent.
